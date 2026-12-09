@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: freshdocs
+  main:
+    web-application-type: none
+    banner-mode: "off"
+    log-startup-info: false
+
+logging:
+  level:
+    root: WARN
+
+decodo:
+  base-url: https://data.decodo.com/v1
+  api-key: ${DECODO_API_KEY:}

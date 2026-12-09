@@ -1,0 +1,389 @@
+{
+  "results": [
+    {
+      "content": {
+        "links": [
+          {
+            "url": "https://decodo.com/legal"
+          },
+          {
+            "url": "https://decodo.com/"
+          },
+          {
+            "url": "https://decodo.com/web-data-api"
+          },
+          {
+            "url": "https://decodo.com/scraping/video-downloader"
+          },
+          {
+            "url": "https://decodo.com/scraping/templates"
+          },
+          {
+            "url": "https://decodo.com/web-data-api/scrape"
+          },
+          {
+            "url": "https://decodo.com/web-data-api/search"
+          },
+          {
+            "url": "https://decodo.com/web-data-api/map"
+          },
+          {
+            "url": "https://decodo.com/web-data-api/crawl"
+          },
+          {
+            "url": "https://decodo.com/scraping/idealo"
+          },
+          {
+            "url": "https://decodo.com/scraping/amazon"
+          },
+          {
+            "url": "https://decodo.com/scraping/google-search"
+          },
+          {
+            "url": "https://decodo.com/scraping/onlyfans"
+          },
+          {
+            "url": "https://decodo.com/scraping/zillow"
+          },
+          {
+            "url": "https://decodo.com/scraping/tiktok"
+          },
+          {
+            "url": "https://decodo.com/scraping/idealista"
+          },
+          {
+            "url": "https://decodo.com/scraping/shein"
+          },
+          {
+            "url": "https://decodo.com/targets"
+          },
+          {
+            "url": "https://decodo.com/proxies/residential-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/isp-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/mobile"
+          },
+          {
+            "url": "https://decodo.com/proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/datacenter-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/site-unblocker"
+          },
+          {
+            "url": "https://decodo.com/proxies/high-speed-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/list"
+          },
+          {
+            "url": "https://decodo.com/proxies/buy"
+          },
+          {
+            "url": "https://decodo.com/proxies/cheap"
+          },
+          {
+            "url": "https://decodo.com/proxies/static-residential-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/socks5"
+          },
+          {
+            "url": "https://decodo.com/proxies/rotating-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/features"
+          },
+          {
+            "url": "https://decodo.com/ai/mcp-server"
+          },
+          {
+            "url": "https://decodo.com/agent-skills"
+          },
+          {
+            "url": "https://decodo.com/sdk"
+          },
+          {
+            "url": "https://decodo.com/ai/python-sdk"
+          },
+          {
+            "url": "https://decodo.com/ai/go-sdk"
+          },
+          {
+            "url": "https://decodo.com/cli"
+          },
+          {
+            "url": "https://decodo.com/integrations/n8n"
+          },
+          {
+            "url": "https://decodo.com/integrations/langchain"
+          },
+          {
+            "url": "https://decodo.com/integrations/openclaw-integration"
+          },
+          {
+            "url": "https://decodo.com/integrations/crewai"
+          },
+          {
+            "url": "https://decodo.com/integrations/llamaindex"
+          },
+          {
+            "url": "https://decodo.com/ai"
+          },
+          {
+            "url": "https://decodo.com/use-cases"
+          },
+          {
+            "url": "https://decodo.com/web-data-api/pricing"
+          },
+          {
+            "url": "https://decodo.com/proxies/residential-proxies/pricing"
+          },
+          {
+            "url": "https://decodo.com/proxies/isp-proxies/pricing"
+          },
+          {
+            "url": "https://decodo.com/proxies/mobile/pricing"
+          },
+          {
+            "url": "https://decodo.com/proxies/datacenter-proxies/pricing"
+          },
+          {
+            "url": "https://decodo.com/proxies/site-unblocker/pricing"
+          },
+          {
+            "url": "https://decodo.com/apps/proxy-extension"
+          },
+          {
+            "url": "https://decodo.com/apps/firefox-proxy-add-on"
+          },
+          {
+            "url": "https://decodo.com/apps/proxy-checker"
+          },
+          {
+            "url": "https://decodo.com/apps"
+          },
+          {
+            "url": "https://decodo.com/decodo-quick-start-guide"
+          },
+          {
+            "url": "https://decodo.com/faq"
+          },
+          {
+            "url": "https://decodo.com/integrations"
+          },
+          {
+            "url": "https://decodo.com/developers"
+          },
+          {
+            "url": "https://decodo.com/compare"
+          },
+          {
+            "url": "https://decodo.com/blog"
+          },
+          {
+            "url": "https://decodo.com/glossary"
+          },
+          {
+            "url": "https://decodo.com/case-studies"
+          },
+          {
+            "url": "https://decodo.com/ecommerce"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/united-states"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/united-kingdom"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/netherlands"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/germany"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/india"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/canada"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/france"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/australia"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/italy"
+          },
+          {
+            "url": "https://decodo.com/proxies/list/spain"
+          },
+          {
+            "url": "https://decodo.com/integrations/chrome"
+          },
+          {
+            "url": "https://decodo.com/integrations/node.js"
+          },
+          {
+            "url": "https://decodo.com/integrations/firefox"
+          },
+          {
+            "url": "https://decodo.com/integrations/safari"
+          },
+          {
+            "url": "https://decodo.com/integrations/postman"
+          },
+          {
+            "url": "https://decodo.com/integrations/android"
+          },
+          {
+            "url": "https://decodo.com/integrations/foxyproxy"
+          },
+          {
+            "url": "https://decodo.com/integrations/windows"
+          },
+          {
+            "url": "https://decodo.com/integrations/linux"
+          },
+          {
+            "url": "https://decodo.com/blog/what-is-curl"
+          },
+          {
+            "url": "https://decodo.com/integrations/octoparse"
+          },
+          {
+            "url": "https://decodo.com/integrations/multilogin"
+          },
+          {
+            "url": "https://decodo.com/integrations/gologin"
+          },
+          {
+            "url": "https://decodo.com/integrations/adspower"
+          },
+          {
+            "url": "https://decodo.com/integrations/apify"
+          },
+          {
+            "url": "https://decodo.com/smartproxy"
+          },
+          {
+            "url": "https://decodo.com/faq/billing/do-you-offer-a-free-trial"
+          },
+          {
+            "url": "https://decodo.com/about"
+          },
+          {
+            "url": "https://decodo.com/careers"
+          },
+          {
+            "url": "https://decodo.com/security-compliance"
+          },
+          {
+            "url": "https://decodo.com/legal/license-agreement"
+          },
+          {
+            "url": "https://decodo.com/proxies/ethical-residential-proxy-sourcing-and-usage"
+          },
+          {
+            "url": "https://decodo.com/legal/ai-chatbot-privacy-notice"
+          },
+          {
+            "url": "https://decodo.com/scraping/ecommerce"
+          },
+          {
+            "url": "https://decodo.com/scraping/serp"
+          },
+          {
+            "url": "https://decodo.com/scraping/social-media"
+          },
+          {
+            "url": "https://decodo.com/faq/billing"
+          },
+          {
+            "url": "https://decodo.com/faq/getting-started"
+          },
+          {
+            "url": "https://decodo.com/best"
+          },
+          {
+            "url": "https://decodo.com/proxy-affiliate-program"
+          },
+          {
+            "url": "https://decodo.com/deals/referral-program"
+          },
+          {
+            "url": "https://decodo.com/ai-newsletter"
+          },
+          {
+            "url": "https://decodo.com/proxies/unlimited-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/dedicated-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/shared-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/udp-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/sticky-residential-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/youtube-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/ebay-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/craigslist-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/pinterest-proxies"
+          },
+          {
+            "url": "https://decodo.com/proxies/shopify-proxies"
+          },
+          {
+            "url": "https://decodo.com/scraping/zoominfo"
+          },
+          {
+            "url": "https://decodo.com/scraping/airbnb"
+          },
+          {
+            "url": "https://decodo.com/scraping/justdial"
+          },
+          {
+            "url": "https://decodo.com/scraping/indeed"
+          },
+          {
+            "url": "https://decodo.com/scraping/google-hotel"
+          },
+          {
+            "url": "https://decodo.com/scraping/google-autocomplete-api"
+          },
+          {
+            "url": "https://decodo.com/scraping/redfin"
+          },
+          {
+            "url": "https://decodo.com/scraping/amazon/asin"
+          }
+        ],
+        "total": 124
+      },
+      "status_code": 200,
+      "url": "https://decodo.com",
+      "sitemap_status": "skip",
+      "map_id": "c85a455c-d0fd-4b92-acb9-cd673444a2c9",
+      "created_at": "2026-12-09 14:08:31",
+      "updated_at": "2026-12-09 14:08:43"
+    }
+  ]
+}
