@@ -1,0 +1,12 @@
+Add three commands to fresh-docs, in the same style:
+
+1. crawl <url> --select=pattern1,pattern2 --limit=15 --out=<dir>
+ - POST /crawl with url, limit, select_paths, JS_retry=true and the Markdown output parameter
+   (use the exact parameter names from samples/crawl-request.sh).
+ - Read crawl_id, then call GET /crawl/{id}/status every 5 seconds while status is "pending".
+ - Read GET /crawl/{id}?type=content: the list of pages is in the "url" field; follow "next" if present.
+ - Write each page to <dir>/pages/NN-slug.md, with the source URL as an HTML comment on the first line.
+2. scrape <url> --out=<file>: POST /scrape with "markdown": true and "headless": "html", and write results[0].content to the file.
+3. pack <dir> --name="<name>": generate <dir>/llms.txt (title, date, one line per page with its title, file and source URL, then the changelog if present) and <dir>/llms-full.txt (all content concatenated).
+
+Add tests based on samples/crawl-content.json and samples/scrape.json, still with no network calls.

@@ -1,0 +1,15 @@
+Read CLAUDE.md and the files in samples/.
+
+Create a command-line tool called "fresh-docs" that calls the Decodo Web Data API
+(base URL https://data.decodo.com/v1, header Authorization: Bearer + the DECODO_API_KEY environment variable).
+
+Start with two commands:
+- search "<query>" [--limit=5]: POST /search with {"query", "limit"}. Print the rank, title and link of each result.
+- map <url>: POST /map with {"url"}. Print one URL per line.
+
+Constraints:
+- A DecodoClient built on RestClient, and Java records modeled on samples/search.json and samples/map.json.
+- One class that parses the command and its options (--option=value).
+- A JUnit test that deserializes samples/search.json and samples/map.json, with no network calls.
+
+Show me the plan before writing any code.
