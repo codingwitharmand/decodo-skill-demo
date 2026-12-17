@@ -42,22 +42,24 @@ Options use the `--option=value` format.
 ```bash
 export DECODO_API_KEY=...   # your key
 
+export fresh-docs='java -jar target/fresh-docs.jar'
+
 # 1. Find the official docs
-java -jar target/fresh-docs.jar search "spring boot 4 migration guide" --limit=3
+fresh-docs search "spring boot 4 migration guide" --limit=3
 
 # 2. List the pages of the docs site
-java -jar target/fresh-docs.jar map https://docs.spring.io
+fresh-docs map https://docs.spring.io
 
 # 3. Crawl only the pages you need
-java -jar target/fresh-docs.jar crawl https://docs.spring.io \
+fresh-docs crawl https://docs.spring.io \
   --select=^/spring-boot/reference --limit=15 --out=.context/spring-boot
 
 # 4. Add the migration guide or release notes
-java -jar target/fresh-docs.jar scrape https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide \
+fresh-docs scrape https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide \
   --out=.context/spring-boot/CHANGELOG.md
 
 # 5. Build the pack
-java -jar target/fresh-docs.jar pack .context/spring-boot --name="Spring Boot 4"
+fresh-docs pack .context/spring-boot --name="Spring Boot 4"
 ```
 
 The result:
