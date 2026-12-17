@@ -1,8 +1,15 @@
 package com.cwa.freshdocs.client;
 
+import com.cwa.freshdocs.ApiFixtures;
+import com.cwa.freshdocs.client.model.CrawlContent;
+import com.cwa.freshdocs.client.model.CrawlJob;
+import com.cwa.freshdocs.client.model.CrawlPage;
+import com.cwa.freshdocs.client.model.CrawlStatus;
 import com.cwa.freshdocs.client.model.MapResponse;
 import com.cwa.freshdocs.client.model.MapResult;
 import com.cwa.freshdocs.client.model.OrganicResult;
+import com.cwa.freshdocs.client.model.ScrapeResponse;
+import com.cwa.freshdocs.client.model.ScrapeResult;
 import com.cwa.freshdocs.client.model.SearchResponse;
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.json.JsonMapper;
@@ -45,5 +52,51 @@ class SampleDeserializationTest {
                 .hasSize(124)
                 .startsWith("https://decodo.com/legal", "https://decodo.com/")
                 .endsWith("https://decodo.com/scraping/amazon/asin");
+    }
+
+    @Test
+    void deserializesCrawlStartAndStatus() {
+        CrawlJob job = mapper.readValue(ApiFixtures.crawlStarted(), CrawlJob.class);
+        assertThat(job.crawlId()).isEqualTo(ApiFixtures.CRAWL_ID);
+        assertThat(job.status()).isEqualTo("pending");
+
+        CrawlStatus status = mapper.readValue(ApiFixtures.crawlStatus("pending"), CrawlStatus.class);
+        assertThat(status.isPending()).isTrue();
+        assertThat(status.completed()).isEqualTo(2);
+        assertThat(status.failed()).isEqualTo(1);
+    }
+
+    @Test
+    void deserializesCrawlContentSample() {
+        CrawlContent first = mapper.readValue(ApiFixtures.crawlContentFirstPage(), CrawlContent.class);
+
+        assertThat(first.crawlId()).isEqualTo(ApiFixtures.CRAWL_ID);
+        assertThat(first.total()).isEqualTo(3);
+        assertThat(first.hasNext()).isTrue();
+        assertThat(first.next()).isEqualTo(ApiFixtures.crawlContentNextUrl());
+        assertThat(first.pages()).singleElement().satisfies(page -> {
+            assertThat(page.url()).isEqualTo(ApiFixtures.HOME_URL);
+            assertThat(page.depth()).isZero();
+            assertThat(page.content())
+                    .isEqualTo(ApiFixtures.crawlContentMarkdown())
+                    .contains("# Engineer. Creator. Teacher. Builder.");
+        });
+
+        CrawlContent last = mapper.readValue(ApiFixtures.crawlContentLastPage(), CrawlContent.class);
+        assertThat(last.hasNext()).isFalse();
+        assertThat(last.pages()).extracting(CrawlPage::status).containsExactly("done", "faulted");
+        assertThat(last.pages().get(1).contentError()).isEqualTo("timeout");
+    }
+
+    @Test
+    void deserializesScrapeSample() {
+        ScrapeResponse response = mapper.readValue(ApiFixtures.scrapeResponse(), ScrapeResponse.class);
+
+        assertThat(response.results()).hasSize(1);
+        ScrapeResult result = response.results().getFirst();
+        assertThat(result.statusCode()).isEqualTo(200);
+        assertThat(result.content())
+                .isEqualTo(ApiFixtures.scrapeMarkdown())
+                .startsWith("[Skip to content](#main)");
     }
 }
