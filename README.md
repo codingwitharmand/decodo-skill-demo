@@ -42,7 +42,7 @@ Options use the `--option=value` format.
 ```bash
 export DECODO_API_KEY=...   # your key
 
-export fresh-docs='java -jar target/fresh-docs.jar'
+alias fresh-docs='java -jar target/fresh-docs.jar'
 
 # 1. Find the official docs
 fresh-docs search "spring boot 4 migration guide" --limit=3
